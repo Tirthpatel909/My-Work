@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Gallery — La Maison Noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" hidden>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="La Maison Noir">
+        <span class="logo-mark">LMN</span>
+        <span class="logo-text">La Maison Noir</span>
+      </a>
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="reserve.html" class="nav-cta">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="eyebrow fade-in">The Room</p>
+      <h1 class="reveal-up">Glimpses of<br>an Evening</h1>
+      <p class="reveal-up delay-1">Plates, pours, and the candlelit quiet of
+        the dining room — a visual pass through La Maison Noir.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY WITH FILTERS ============ -->
+  <section class="page-section">
+    <div class="gallery-filter">
+      <input type="radio" name="galleryfilter" id="filter-all" checked>
+      <input type="radio" name="galleryfilter" id="filter-food">
+      <input type="radio" name="galleryfilter" id="filter-dishes">
+      <input type="radio" name="galleryfilter" id="filter-ambience">
+      <div class="filter-labels">
+        <label for="filter-all" class="filter-label">All</label>
+        <label for="filter-food" class="filter-label">Food</label>
+        <label for="filter-dishes" class="filter-label">Premium Dishes</label>
+        <label for="filter-ambience" class="filter-label">Ambience</label>
+      </div>
+    </div>
+
+    <div class="gallery-masonry">
+      <figure class="gm-item gm-big cat-food">
+        <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Wood-fired gourmet plate" loading="lazy">
+        <figcaption>Fire and patience</figcaption>
+      </figure>
+      <figure class="gm-item gm-wide cat-ambience">
+        <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Candlelit dining room" loading="lazy">
+        <figcaption>The dining room at dusk</figcaption>
+      </figure>
+      <figure class="gm-item cat-dishes">
+        <img src="https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Plated tasting course" loading="lazy">
+        <figcaption>The first course</figcaption>
+      </figure>
+      <figure class="gm-item cat-dishes">
+        <img src="https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Dessert plating" loading="lazy">
+        <figcaption>The final note</figcaption>
+      </figure>
+      <figure class="gm-item gm-wide cat-ambience">
+        <img src="https://images.pexels.com/photos/2611817/pexels-photo-2611817.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Pouring red wine" loading="lazy">
+        <figcaption>The cellar selection</figcaption>
+      </figure>
+      <figure class="gm-item gm-tall cat-food">
+        <img src="https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Candlelit table setting" loading="lazy">
+        <figcaption>Table for two</figcaption>
+      </figure>
+      <figure class="gm-item cat-dishes">
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Gourmet plated dish" loading="lazy">
+        <figcaption>The main course</figcaption>
+      </figure>
+      <figure class="gm-item cat-dishes">
+        <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Fine dining presentation" loading="lazy">
+        <figcaption>Plated with intent</figcaption>
+      </figure>
+      <figure class="gm-item gm-wide cat-ambience">
+        <img src="https://images.pexels.com/photos/260932/pexels-photo-260932.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Restaurant interior" loading="lazy">
+        <figcaption>The room before service</figcaption>
+      </figure>
+      <figure class="gm-item cat-food">
+        <img src="https://images.pexels.com/photos/302680/pexels-photo-302680.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Chef preparing food" loading="lazy">
+        <figcaption>At the pass</figcaption>
+      </figure>
+      <figure class="gm-item cat-food">
+        <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Fresh ingredients" loading="lazy">
+        <figcaption>From the market</figcaption>
+      </figure>
+      <figure class="gm-item gm-tall cat-ambience">
+        <img src="https://images.pexels.com/photos/2898183/pexels-photo-2898183.jpeg?auto=compress&cs=tinysrgb&w=600"
+             alt="Bar and wine bottles" loading="lazy">
+        <figcaption>The bar at last light</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="page-section alt">
+    <div class="gallery-stats">
+      <div class="stat">
+        <span class="stat-num">10</span>
+        <span class="stat-label">Years</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">8</span>
+        <span class="stat-label">Tables</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">1</span>
+        <span class="stat-label">Star</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">24</span>
+        <span class="stat-label">Producers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="page-section" style="text-align:center;">
+    <p class="eyebrow">See It In Person</p>
+    <h2 class="section-title light" style="margin-bottom:1.5rem;">Reserve<br>Your Evening</h2>
+    <a href="reserve.html" class="btn btn-gold">Book a Table</a>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-mark">LMN</span>
+        <p>La Maison Noir — a culinary atelier.<br>
+          Eight tables. One menu. No compromise.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Wed — Fri · 7:00pm</p>
+        <p>Sat — Sun · 6:30 &amp; 9:00pm</p>
+        <p>Mon — Tue · Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>14 Vellum Lane</p>
+        <p>Old Quarter</p>
+        <p>+1 (555) 014-8270</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="reserve.html">Reserve</a></p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>© 2024 La Maison Noir. All rights reserved.</p>
+      <p>Crafted with care · HTML &amp; CSS only</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Full Carte — La Maison Noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" hidden>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="La Maison Noir">
+        <span class="logo-mark">LMN</span>
+        <span class="logo-text">La Maison Noir</span>
+      </a>
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reserve.html" class="nav-cta">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ MENU HERO ============ -->
+  <section class="menu-hero">
+    <div class="menu-hero-content">
+      <p class="eyebrow fade-in">The Full Carte</p>
+      <h1 class="reveal-up">Every Course,<br>Every Pour</h1>
+      <p class="reveal-up delay-1">Our complete à la carte selection, from the first bite to the
+        final glass. Written by the season, finished over fire, poured with intent.</p>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORY JUMP BAR ============ -->
+  <nav class="cat-bar" aria-label="Menu categories">
+    <div class="cat-bar-inner">
+      <a href="#starters">Starters</a>
+      <a href="#mains">Mains</a>
+      <a href="#sides">Sides</a>
+      <a href="#desserts">Desserts</a>
+      <a href="#wine">Wine Cellar</a>
+      <a href="#cocktails">Cocktails</a>
+      <a href="#zero-proof">Zero-Proof</a>
+    </div>
+  </nav>
+
+  <!-- ============ STARTERS ============ -->
+  <section id="starters" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">To Begin</p>
+      <h2 class="section-title">Starters</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">Small plates designed to awaken the palate and set the evening in motion.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Charred Octopus</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">28</span>
+        </div>
+        <p>smoked paprika, fingerling potato, saffron aioli</p>
+        <div class="mi-tags"><span class="tag chef">Chef's Pick</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Beet Tartare</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">22</span>
+        </div>
+        <p>roasted golden beets, capers, cured yolk, rye crisp</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Wood-Fired Bread</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">18</span>
+        </div>
+        <p>cultured butter, smoked salt, seasonal conserve</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Oyster &amp; Foam</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">26</span>
+        </div>
+        <p>half-dozen, cucumber granita, chili oil</p>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Smoked Bone Marrow</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">24</span>
+        </div>
+        <p>parsley-shallot salad, toasted sourdough, sea salt</p>
+        <div class="mi-tags"><span class="tag new">New</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Pear &amp; Endive</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">20</span>
+        </div>
+        <p>shaved endive, walnuts, blue cheese, honey vinaigrette</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MAINS ============ -->
+  <section id="mains" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">The Centre</p>
+      <h2 class="section-title">Mains</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">The heart of the evening — each plate finished over oak and vine embers.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Dry-Aged Ribeye</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">62</span>
+        </div>
+        <p>45-day aged, bone marrow jus, charred cipollini</p>
+        <div class="mi-tags"><span class="tag chef">Chef's Pick</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Brick-Pressed Duck</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">48</span>
+        </div>
+        <p>cherry gastrique, confit leg, burnt honey carrot</p>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Wild Mushroom Tortellini</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">38</span>
+        </div>
+        <p>porcini, brown butter, aged parmesan, truffle</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Cedar-Plank Halibut</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">44</span>
+        </div>
+        <p>fennel purée, citrus beurre blanc, dill oil</p>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Lamb Shoulder</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">54</span>
+        </div>
+        <p>slow-braised 12h, anchovy crumb, charred greens</p>
+        <div class="mi-tags"><span class="tag new">New</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Heirloom Squash</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">34</span>
+        </div>
+        <p>whole-roasted kabocha, sage nut crumble, brown butter</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIDES ============ -->
+  <section id="sides" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">Alongside</p>
+      <h2 class="section-title">Sides</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">Shared plates to accompany the main event.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Embered Greens</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">14</span>
+        </div>
+        <p>charred broccolini, garlic confit, lemon</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Truffle Pomme</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">16</span>
+        </div>
+        <p>duck-fat potatoes, shaved black truffle, chive</p>
+        <div class="mi-tags"><span class="tag chef">Chef's Pick</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Burnt Honey Carrots</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">13</span>
+        </div>
+        <p>heritage carrots, honey glaze, dukkah</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Creamed Corn</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">14</span>
+        </div>
+        <p>smoked corn, crème fraîche, esplette</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESSERTS ============ -->
+  <section id="desserts" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">To Conclude</p>
+      <h2 class="section-title">Desserts</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">A study in restraint — bitter, sweet, smoke, and salt in balance.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Burnt Basque Cheesecake</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">16</span>
+        </div>
+        <p>blackened crust, sea salt, macerated cherry</p>
+        <div class="mi-tags"><span class="tag chef">Chef's Pick</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Dark Chocolate Cigar</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">18</span>
+        </div>
+        <p>ash-dusted ganache, hazelnut praline, crème anglaise</p>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Smoked Honey Tart</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">15</span>
+        </div>
+        <p>buckwheat crust, whipped crème fraîche, lavender</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Aged Cheese Board</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">22</span>
+        </div>
+        <p>three cheeses, honeycomb, walnut, quince paste</p>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Olive Oil Cake</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">14</span>
+        </div>
+        <p>citrus mascarpone, candied zest, micro basil</p>
+        <div class="mi-tags"><span class="tag veg">Vegetarian</span></div>
+      </div>
+      <div class="menu-item">
+        <div class="mi-head">
+          <span class="mi-name">Wood-Fired Pineapple</span>
+          <span class="mi-dots"></span>
+          <span class="mi-price">16</span>
+        </div>
+        <p>rum caramel, toasted coconut, lime sorbet</p>
+        <div class="mi-tags"><span class="tag new">New</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TASTING MENU CALLOUT ============ -->
+  <section class="tasting-callout">
+    <p class="eyebrow">The Full Experience</p>
+    <h2>Seven-Course Tasting Menu</h2>
+    <div class="price-line">95</div>
+    <p>per guest · a guided journey through the season's best.
+      Wine pairing available for an additional <span class="gold">45</span> per guest.</p>
+
+    <ul class="tasting-courses">
+      <li><span class="tc-num">I</span><span class="tc-name">Amuse-Bouche</span><span class="tc-note">chef's whim</span></li>
+      <li><span class="tc-num">II</span><span class="tc-name">Cold Starter</span><span class="tc-note">from the garden</span></li>
+      <li><span class="tc-num">III</span><span class="tc-name">Warm Starter</span><span class="tc-note">from the fire</span></li>
+      <li><span class="tc-num">IV</span><span class="tc-name">Pasta Course</span><span class="tc-note">hand-rolled</span></li>
+      <li><span class="tc-num">V</span><span class="tc-name">Main</span><span class="tc-note">protein or vegetable</span></li>
+      <li><span class="tc-num">VI</span><span class="tc-name">Cheese</span><span class="tc-note">aged selection</span></li>
+      <li><span class="tc-num">VII</span><span class="tc-name">Dessert</span><span class="tc-note">final note</span></li>
+    </ul>
+
+    <a href="reserve.html" class="btn btn-gold">Reserve a Table</a>
+  </section>
+
+  <!-- ============ WINE CELLAR ============ -->
+  <section id="wine" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">The Cellar</p>
+      <h2 class="section-title">Wine Selection</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">A curated list of low-intervention growers. By the glass and the bottle.</p>
+    </div>
+    <div class="menu-grid bev">
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Champagne Brut, Grower NV</div>
+          <div class="bev-origin">Champagne, France · by the glass</div>
+        </div>
+        <span class="bev-price">22</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Sancerre Blanc</div>
+          <div class="bev-origin">Loire Valley, France · 2022</div>
+        </div>
+        <span class="bev-price">18</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Etna Rosso</div>
+          <div class="bev-origin">Sicily, Italy · 2021</div>
+        </div>
+        <span class="bev-price">19</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Côte-Rôtie Syrah</div>
+          <div class="bev-origin">Rhône, France · 2019</div>
+        </div>
+        <span class="bev-price">26</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Priorat Garnatxa</div>
+          <div class="bev-origin">Catalonia, Spain · 2020</div>
+        </div>
+        <span class="bev-price">21</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Riesling Kabinett</div>
+          <div class="bev-origin">Mosel, Germany · 2022</div>
+        </div>
+        <span class="bev-price">16</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Oregon Pinot Noir</div>
+          <div class="bev-origin">Willamette Valley, USA · 2021</div>
+        </div>
+        <span class="bev-price">20</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Tawny Port, 20 Year</div>
+          <div class="bev-origin">Douro, Portugal · by the glass</div>
+        </div>
+        <span class="bev-price">18</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COCKTAILS ============ -->
+  <section id="cocktails" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">The Bar</p>
+      <h2 class="section-title">Cocktails</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">Built with house-made bitters, syrups, and the same patience as the kitchen.</p>
+    </div>
+    <div class="menu-grid bev">
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">The Ember Old Fashioned</div>
+          <div class="bev-desc">smoked bourbon, demerara, charred orange bitters</div>
+        </div>
+        <span class="bev-price">19</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Garden Negroni</div>
+          <div class="bev-desc">gin, campari, sweet vermouth, rosemary smoke</div>
+        </div>
+        <span class="bev-price">18</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Pear &amp; Ash</div>
+          <div class="bev-desc">mezcal, pear liqueur, lime, activated charcoal</div>
+        </div>
+        <span class="bev-price">20</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Champagne Sundown</div>
+          <div class="bev-desc">grower champagne, elderflower, grapefruit twist</div>
+        </div>
+        <span class="bev-price">22</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Bee's Knees Noir</div>
+          <div class="bev-desc">gin, smoked honey, lemon, sea salt</div>
+        </div>
+        <span class="bev-price">18</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Vellum Lane Sour</div>
+          <div class="bev-desc">rye, brown butter, lemon, egg white, nutmeg</div>
+        </div>
+        <span class="bev-price">19</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ZERO-PROOF ============ -->
+  <section id="zero-proof" class="menu-section">
+    <div class="section-head">
+      <p class="eyebrow">Without the Pour</p>
+      <h2 class="section-title">Zero-Proof</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="section-sub">All the craft, none of the alcohol. Built to pair with every course.</p>
+    </div>
+    <div class="menu-grid bev">
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Smoke &amp; Mirrors</div>
+          <div class="bev-desc">beet shrub, smoked tea, citrus, soda</div>
+        </div>
+        <span class="bev-price">12</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Garden Party</div>
+          <div class="bev-desc">cucumber, basil, elderflower tonic, lime</div>
+        </div>
+        <span class="bev-price">11</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Hibiscus High</div>
+          <div class="bev-desc">hibiscus, ginger, grapefruit, sparkling water</div>
+        </div>
+        <span class="bev-price">11</span>
+      </div>
+      <div class="bev-row">
+        <div>
+          <div class="bev-name">Honeyed Pear</div>
+          <div class="bev-desc">pear, smoked honey, rosemary, soda</div>
+        </div>
+        <span class="bev-price">12</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESERVE CTA ============ -->
+  <section class="tasting-callout">
+    <p class="eyebrow">Ready to Join Us?</p>
+    <h2>Reserve Your Evening</h2>
+    <p>We seat one service per night, Wednesday through Sunday, beginning at 7:00pm.</p>
+    <a href="reserve.html" class="btn btn-gold">Book a Table</a>
+    <a href="index.html" class="btn btn-ghost">Back to Home</a>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <span class="logo-mark">LMN</span>
+    <p>La Maison Noir — a culinary atelier.</p>
+    <p>Eight tables. One menu. No compromise.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="chefs.html">Chefs</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reserve.html">Reserve</a>
+      <a href="#starters">Top of Menu</a>
+    </div>
+    <p>© 2024 La Maison Noir · Crafted with HTML &amp; CSS only</p>
+  </footer>
+
+</body>
+</html>

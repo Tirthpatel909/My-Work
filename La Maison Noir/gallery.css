@@ -1,0 +1,149 @@
+/* ============================================================
+   La Maison Noir — Gallery Page
+   ============================================================ */
+
+/* Category filter tabs (CSS-only via radio) */
+.gallery-filter { max-width: 760px; margin: 0 auto 3rem; }
+.gallery-filter input[type="radio"] { position: absolute; opacity: 0; pointer-events: none; }
+
+.filter-labels {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(0.8rem, 2vw, 1.8rem);
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 0;
+}
+.filter-label {
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.8rem 0.5rem 1.2rem;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.4s var(--ease);
+}
+.filter-label:hover { color: var(--cream); }
+.filter-label::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0.5rem; right: 0.5rem;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.4s var(--ease);
+}
+#filter-all:checked      ~ .filter-labels .filter-label[for="filter-all"],
+#filter-food:checked     ~ .filter-labels .filter-label[for="filter-food"],
+#filter-dishes:checked   ~ .filter-labels .filter-label[for="filter-dishes"],
+#filter-ambience:checked ~ .filter-labels .filter-label[for="filter-ambience"] {
+  color: var(--gold);
+}
+#filter-all:checked      ~ .filter-labels .filter-label[for="filter-all"]::after,
+#filter-food:checked     ~ .filter-labels .filter-label[for="filter-food"]::after,
+#filter-dishes:checked   ~ .filter-labels .filter-label[for="filter-dishes"]::after,
+#filter-ambience:checked ~ .filter-labels .filter-label[for="filter-ambience"]::after {
+  transform: scaleX(1);
+}
+
+/* Masonry-style grid */
+.gallery-masonry {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 1rem;
+}
+.gm-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+.gm-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  filter: brightness(0.75) saturate(0.92);
+  transition: transform 0.8s var(--ease), filter 0.8s var(--ease);
+}
+.gm-item:hover img {
+  transform: scale(1.08);
+  filter: brightness(1) saturate(1.05);
+}
+.gm-item figcaption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.2rem;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--paper);
+  background: linear-gradient(180deg, transparent 45%, rgba(13,11,10,0.85) 100%);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+.gm-item:hover figcaption { opacity: 1; transform: translateY(0); }
+
+/* Span variations for visual rhythm */
+.gm-wide  { grid-column: span 2; }
+.gm-tall  { grid-row: span 2; }
+.gm-big   { grid-column: span 2; grid-row: span 2; }
+
+/* Filter logic: hide items that don't match active filter */
+#filter-food:checked     ~ .gallery-masonry .gm-item:not(.cat-food),
+#filter-dishes:checked   ~ .gallery-masonry .gm-item:not(.cat-dishes),
+#filter-ambience:checked ~ .gallery-masonry .gm-item:not(.cat-ambience) {
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+  position: absolute;
+  visibility: hidden;
+}
+
+/* Stats strip */
+.gallery-stats {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  flex-wrap: wrap;
+}
+.gallery-stats .stat { text-align: center; }
+.gallery-stats .stat-num {
+  font-family: var(--serif);
+  font-size: 2.8rem;
+  font-weight: 500;
+  color: var(--gold);
+  line-height: 1;
+}
+.gallery-stats .stat-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+  }
+  .gm-big { grid-column: span 2; grid-row: span 2; }
+  .gm-wide { grid-column: span 2; }
+  .gm-tall { grid-row: span 1; }
+}
+@media (max-width: 480px) {
+  .filter-labels { gap: 0.4rem; }
+  .filter-label { font-size: 0.68rem; padding: 0.6rem 0.3rem 1rem; }
+}
